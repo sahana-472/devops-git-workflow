@@ -1,4 +1,3 @@
-
 # Task Activities
 
 - [x] Install and configure Git
@@ -7,9 +6,12 @@
 - [x] Create README.md
 - [x] Create .gitignore
 - [x] Document project using Markdown
-- [ ] Create development branches
-- [ ] Commit project changes
-- [ ] Push branches to GitHub
-- [ ] Create Pull Requests
-- [ ] Merge branches
-- [ ] Create Git tag
+- [x] Create main branch
+- [x] Create dev branch
+- [x] Create feature branch
+- [x] Commit project changes
+- [x] Push branches to GitHub
+- [x] Create feature to dev Pull Request
+- [x] Create dev to main Pull Request
+- [x] Merge branches
+- [x] Create Git tag v1.0
